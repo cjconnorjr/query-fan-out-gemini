@@ -1,0 +1,4 @@
+.env
+fanout_queries.csv
+__pycache__/
+*.pyc
